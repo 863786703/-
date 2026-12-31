@@ -1,0 +1,14 @@
+# Godot 4
+godot/.godot/
+godot/*.translation
+godot/*.import
+
+# Blender 自动备份与临时文件
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+
+# 系统杂项
+.DS_Store
+Thumbs.db
